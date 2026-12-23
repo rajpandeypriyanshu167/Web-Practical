@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-card">
+        <div class="calc-header">
+            <span class="badge">Unit 4 • JavaScript</span>
+            <h1>Simple Calculator</h1>
+            <p class="subtitle">Enter two numbers and choose an operation</p>
+        </div>
+
+        <div id="resultBox" class="result-box" aria-live="polite">
+            <span class="result-label">Output</span>
+            <span id="resultValue" class="result-value">0</span>
+        </div>
+
+        <div class="inputs-row">
+            <div class="input-group">
+                <label for="num1">First Number</label>
+                <input type="number" id="num1" placeholder="e.g. 24" step="any">
+            </div>
+
+            <div class="input-group">
+                <label for="num2">Second Number</label>
+                <input type="number" id="num2" placeholder="e.g. 6" step="any">
+            </div>
+        </div>
+
+        <div class="btn-grid">
+            <button id="btnAdd" class="op-btn op-add" type="button">+ Add</button>
+            <button id="btnSub" class="op-btn op-sub" type="button">&minus; Subtract</button>
+            <button id="btnMul" class="op-btn op-mul" type="button">&times; Multiply</button>
+            <button id="btnDiv" class="op-btn op-div" type="button">&divide; Divide</button>
+        </div>
+
+        <button id="btnClear" class="clear-btn" type="button">Clear Inputs</button>
+
+        <p class="credit">Priyansu Raj (ERP: RU-26-00087) | Practical 4 – Unit 4</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

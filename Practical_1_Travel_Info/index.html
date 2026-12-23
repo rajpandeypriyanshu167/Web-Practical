@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Jaipur - The Pink City of India</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 45%, #fef3c7 100%);
+            color: #1f2937;
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 36px 18px;
+        }
+        .page-card {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 20px 45px rgba(159, 18, 57, 0.12);
+            border: 1px solid rgba(225, 29, 72, 0.12);
+        }
+        .hero {
+            background: linear-gradient(135deg, #9f1239 0%, #e11d48 55%, #f97316 100%);
+            color: #ffffff;
+            padding: 48px 36px;
+            text-align: center;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+        h1 {
+            font-size: 2.3rem;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .hero h3 {
+            font-weight: 400;
+            font-size: 1.15rem;
+            color: #ffe4e6;
+        }
+        .content {
+            padding: 36px;
+        }
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, #fda4af, #fed7aa, transparent);
+            margin: 26px 0;
+        }
+        h2 {
+            color: #9f1239;
+            font-size: 1.45rem;
+            margin-bottom: 12px;
+        }
+        p {
+            margin-bottom: 14px;
+            color: #374151;
+        }
+        mark {
+            background-color: #fef08a;
+            color: #854d0e;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .travel-tip {
+            background: #fff7ed;
+            border-left: 4px solid #f97316;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 12px;
+        }
+        ul.places-list {
+            list-style: none;
+            display: grid;
+            gap: 14px;
+            margin-top: 12px;
+        }
+        ul.places-list li {
+            background: #fff1f2;
+            border: 1px solid #fecdd3;
+            padding: 16px 18px;
+            border-radius: 12px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        ul.places-list li:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(159, 18, 57, 0.1);
+        }
+        ul.places-list li strong {
+            color: #881337;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 1.05rem;
+        }
+        .footer {
+            background: #1f2937;
+            color: #d1d5db;
+            text-align: center;
+            padding: 18px 24px;
+            font-size: 0.9rem;
+        }
+        .footer strong {
+            color: #fda4af;
+        }
+        @media (max-width: 600px) {
+            .hero { padding: 34px 20px; }
+            h1 { font-size: 1.8rem; }
+            .content { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Purpose: This webpage provides basic travel information about Jaipur, India,
+         demonstrating fundamental HTML5 structure, headings, paragraphs, unordered lists,
+         line breaks, horizontal rules, and text formatting tags. -->
+
+    <article class="page-card">
+        <header class="hero">
+            <span class="badge">Rajasthan, India</span>
+            <h1>Jaipur – The Pink City of India</h1>
+            <h3>A Royal Destination in Rajasthan</h3>
+        </header>
+
+        <div class="content">
+            <h2>About Jaipur</h2>
+            <p>
+                <strong>Jaipur</strong>, the capital city of Rajasthan, is world-famous for its
+                <em>magnificent palaces, vibrant bazaars, and rich Rajput heritage</em>. Known as the
+                <b>Pink City</b> because of the distinctive terracotta-pink hue of its historic buildings,
+                Jaipur forms a key part of India's renowned <mark>Golden Triangle</mark> tourist circuit
+                along with Delhi and Agra.
+            </p>
+            <p>
+                Founded in <u>1727</u> by Maharaja Sawai Jai Singh II, the city blends royal architecture
+                with lively local culture. Visitors can enjoy traditional Rajasthani cuisine, explore
+                centuries-old forts perched on the Aravalli hills, and shop for handcrafted textiles,
+                blue pottery, and jewelry.
+            </p>
+            <div class="travel-tip">
+                <strong>Best time to visit:</strong><br>
+                October to March, when the weather is cool, pleasant, and ideal for sightseeing.
+            </div>
+
+            <hr>
+
+            <h2>Top Three Places to Visit</h2>
+            <ul class="places-list">
+                <li>
+                    <strong>Hawa Mahal (Palace of Winds)</strong>
+                    A stunning five-story red and pink sandstone monument featuring
+                    <em>953 small intricately carved windows</em> (jharokhas) designed to let cool breezes flow inside.
+                </li>
+                <li>
+                    <strong>Amber Fort (Amer Fort)</strong>
+                    A majestic hilltop fortress overlooking Maota Lake, famous for its artistic Hindu-style
+                    elements and the sparkling <i>Sheesh Mahal</i> (Mirror Palace).
+                </li>
+                <li>
+                    <strong>City Palace</strong>
+                    A grand royal residence complex in the heart of the old city showcasing museums,
+                    courtyards, and traditional Rajasthani art.
+                </li>
+            </ul>
+        </div>
+
+        <footer class="footer">
+            <small>
+                Created by: <strong>Priyansu Raj</strong> (ERP: RU-26-00087)<br>
+                Web Development Laboratory | Practical 1 – Unit 1
+            </small>
+        </footer>
+    </article>
+</body>
+</html>
